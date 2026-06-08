@@ -1,38 +1,87 @@
-.App {
-  text-align: center;
+/* Simple styles for CRUD Películas app */
+body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	background: #f5f7fa;
+	color: #222;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+div {
+	max-width: 640px;
+	width: 94%;
+	margin: 40px auto;
+	background: #fff;
+	padding: 20px;
+	border-radius: 8px;
+	box-shadow: 0 6px 20px rgba(20,30,50,0.06);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1 {
+	text-align: center;
+	margin: 0 0 16px 0;
+	font-size: 1.6rem;
+	color: #333;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+input[type="text"] {
+	width: calc(100% - 12px);
+	padding: 8px 10px;
+	border: 1px solid #e0e6ef;
+	border-radius: 6px;
+	font-size: 1rem;
+	box-sizing: border-box;
 }
 
-.App-link {
-  color: #61dafb;
+button {
+	padding: 8px 12px;
+	margin-top: 8px;
+	margin-right: 8px;
+	border: none;
+	background: #1976d2;
+	color: #fff;
+	border-radius: 6px;
+	cursor: pointer;
+	font-size: 0.95rem;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button:hover { opacity: 0.92; }
+
+ul {
+	list-style: none;
+	padding: 0;
+	margin: 16px 0 0 0;
 }
+
+li {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 10px 12px;
+	border-bottom: 1px solid #f0f2f6;
+}
+
+li .title {
+	flex: 1;
+	margin-right: 12px;
+}
+
+li button {
+	padding: 6px 10px;
+	margin-left: 8px;
+	background: #1976d2;
+	border-radius: 6px;
+}
+
+li button:last-of-type {
+	background: #e53935;
+}
+
+@media (max-width:480px) {
+	div { padding: 12px; }
+	button { padding: 8px 10px; }
+	li { padding: 8px 6px; }
+}
+
